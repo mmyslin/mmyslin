@@ -1,5 +1,3 @@
-### Hi, I'm Mark 👋
-
 **[Sideboard](https://github.com/mmyslin/sideboard)** — your GitHub Issues as a live roadmap board in Claude Code.
 
 <a href="https://github.com/mmyslin/sideboard">
