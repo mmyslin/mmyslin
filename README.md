@@ -1,4 +1,4 @@
-<a href="https://github.com/mmyslin/sideboard"><img align="right" width="450" alt="Sideboard — a live roadmap board pinned beside Claude Code chat" src="https://github.com/user-attachments/assets/fa8e6c52-b8d9-4615-9c85-79ada1c75024" /></a>
+<a href="https://github.com/mmyslin/sideboard"><img align="right" width="480" alt="Sideboard — a live roadmap board pinned beside Claude Code chat" src="https://github.com/user-attachments/assets/fa8e6c52-b8d9-4615-9c85-79ada1c75024" /></a>
 
 ### [Sideboard](https://github.com/mmyslin/sideboard)
 
